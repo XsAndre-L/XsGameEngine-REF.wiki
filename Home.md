@@ -16,6 +16,9 @@ git clone --recurse-submodules https://github.com/XsAndre-L/XsGameEngine-REF.git
   if it fails to build, build again
 - After a successful build, run the root CMakeLists.txt file as the startup file.
 
+> Note:
+> Make sure that VULKAN_SDK environment variable is set accurately.
+
 ## Project List
 ### XsGameEngine[ReferenceProject]
 This project is the largest reference I've built that resembles a sliver of a game engine, this project will be updated as I learn more about game engines.
