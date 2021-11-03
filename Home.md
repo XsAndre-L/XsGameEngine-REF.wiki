@@ -6,8 +6,9 @@ Please note that I'm far from a pro and any line of code in this project could b
 ***
 
 ## Build Instructions
-> git clone --recurse-submodules https://github.com/XsAndre-L/XsGameEngine-REF.git
-
+`
+git clone --recurse-submodules https://github.com/XsAndre-L/XsGameEngine-REF.git
+` 
 - Open Visual Studio and "Open a local folder"
 - Select the repository directory
 - Wait for CMake configuration to complete
