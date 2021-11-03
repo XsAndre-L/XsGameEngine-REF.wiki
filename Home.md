@@ -23,7 +23,7 @@ git clone --recurse-submodules https://github.com/XsAndre-L/XsGameEngine-REF.git
 ### XsGameEngine[ReferenceProject]
 This project is the largest reference I've built that resembles a sliver of a game engine, this project will be updated as I learn more about game engines.
 
-What I still need to learn and implement for a reference:
+What I still need to implement:
 - Needs correct memory management for Vulkan Renderer
 - Needs OpenGL support for reference to running multiple Render APIs 
 - Needs correct implementation of Layers
