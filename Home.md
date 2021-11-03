@@ -6,7 +6,7 @@ Please note that I'm far from a pro and any line of code in this project could b
 ***
 
 ## Build Instructions
-Coming Soon!
+> git clone --recurse-submodules [--branch=DevBranch]
 
 ## Project List
 ### XsGameEngine[ReferenceProject]
